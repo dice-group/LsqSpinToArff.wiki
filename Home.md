@@ -4,6 +4,7 @@
 
 * https://github.com/dice-group/LSQ
 * https://github.com/AKSW/LSQ (https://github.com/AKSW/LSQ/issues/7)
+* Run: `lsq -f input.log -o output.ttl -r q`
 
 ### Weka / ARFF
 
