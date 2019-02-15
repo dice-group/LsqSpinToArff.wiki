@@ -1,0 +1,11 @@
+## Resources
+
+### LSQ
+
+* https://github.com/dice-group/LSQ
+* https://github.com/AKSW/LSQ (https://github.com/AKSW/LSQ/issues/7)
+
+### Weka / ARFF
+
+* https://www.cs.waikato.ac.nz/ml/weka/
+* https://waikato.github.io/weka-wiki/arff/
