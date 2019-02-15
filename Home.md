@@ -6,12 +6,13 @@
 * Code: https://github.com/dice-group/LSQ
 * Code: https://github.com/AKSW/LSQ (https://github.com/AKSW/LSQ/issues/7)
 * Run: `lsq -f input.log -o output.ttl -r q` (Tested with part of SWDF.log, 1.1 GB, link at LSQ website)
-* Run from Eclipse: Use project _lsq-cli_ and class _org.aksw.simba.lsq.cli.main.MainLSQ_. Set CL arguments.
+* Run from Eclipse: Use project _lsq-cli_ and class _org.aksw.simba.lsq.cli.main.MainLSQ_.  
+  Set CL arguments `-f input.txt -o output.ttl -m sparql -r q`
 
-### LSQ coding
+### LSQ insights
 
-* Input formats: [WebLogParser.java](https://github.com/dice-group/LSQ/blob/master/lsq-core/src/main/java/org/aksw/simba/lsq/util/WebLogParser.java)
-* Input formats seem to be loaded by using [default-log-formats.ttl](https://github.com/dice-group/LSQ/blob/master/lsq-cli/src/main/java/org/aksw/simba/lsq/cli/main/LsqCliParser.java#L89)
+* Input formats are defined here: [default-log-formats.ttl](https://github.com/dice-group/LSQ/blob/master/lsq-core/src/main/resources/default-log-formats.ttl)  
+  (There are more formats than in the documentation)
 
 ## Weka / ARFF
 
