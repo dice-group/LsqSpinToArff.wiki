@@ -16,5 +16,6 @@
 
 ## Weka / ARFF
 
-* https://www.cs.waikato.ac.nz/ml/weka/
-* https://waikato.github.io/weka-wiki/arff/
+* Weka: https://www.cs.waikato.ac.nz/ml/weka/
+* ARFF: https://waikato.github.io/weka-wiki/arff/
+* Weka videos: [Data Mining](https://www.cs.waikato.ac.nz/ml/weka/mooc/dataminingwithweka/), [More](https://www.cs.waikato.ac.nz/ml/weka/mooc/moredataminingwithweka/), [Advanced](https://www.cs.waikato.ac.nz/ml/weka/mooc/advanceddataminingwithweka/)
