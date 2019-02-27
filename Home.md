@@ -23,3 +23,9 @@
 ### Weka usage
 
 * To use J48, you may have to add the filter _NumericToNominal_
+
+### Weka code
+
+* SVN: https://svn.cms.waikato.ac.nz/svn/weka/
+* Maven: https://mvnrepository.com/artifact/nz.ac.waikato.cms.weka/weka-stable
+* Git: https://github.com/Waikato/weka-trunk
