@@ -22,7 +22,7 @@
 
 ### Weka usage
 
-* To use J48, you may have to add the filter _NumericToNominal_
+* To use J48, you may have to add the filters _NumericToNominal_ and _StringToNominal_.
 
 ### Weka code
 
