@@ -31,3 +31,31 @@
 * SVN: https://svn.cms.waikato.ac.nz/svn/weka/
 * Maven: https://mvnrepository.com/artifact/nz.ac.waikato.cms.weka/weka-stable
 * Git: https://github.com/Waikato/weka-3.8 | https://github.com/Waikato/weka-trunk
+
+## LsqSpinToArff
+
+For multiple runs, you can create a directory containing files named as follows:
+```
+SELECT-1-pos.txt  
+SELECT-1-neg.txt  
+SELECT-2-pos.txt  
+SELECT-2-neg.txt  
+...
+```
+Create a file with prefixes using the command `ls -1 DIRECTORY > prefixes.txt`.  
+Remove the `-pos.txt` and `-neg.txt` parts.  
+Use the following terminal/console code to process all files:
+```bash
+for i in `cat prefixes.txt`; do
+echo $i;
+
+java \
+ -Xms1200m -Xmx1200m    \
+ -jar LsqSpinToArff-jar-with-dependencies.jar \
+DIRECTORY/$i-pos.txt \
+DIRECTORY/$i-neg.txt \
+./results \
+lsq-cli-1.0.0-jar-with-dependencies.jar
+
+done
+```
