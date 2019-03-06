@@ -1,5 +1,7 @@
 # Resources
 
+* LsqSpinToArff code: https://github.com/dice-group/LsqSpinToArff
+
 ## LSQ
 
 * Website: https://dice-group.github.io/LSQ/
@@ -29,4 +31,3 @@
 * SVN: https://svn.cms.waikato.ac.nz/svn/weka/
 * Maven: https://mvnrepository.com/artifact/nz.ac.waikato.cms.weka/weka-stable
 * Git: https://github.com/Waikato/weka-3.8 | https://github.com/Waikato/weka-trunk
-* [[Weka]]
