@@ -1,5 +1,6 @@
 # Resources
 
+* For a regex-based approach, see https://github.com/dice-group/SPAB
 * LsqSpinToArff code: https://github.com/dice-group/LsqSpinToArff
 
 ## LSQ
